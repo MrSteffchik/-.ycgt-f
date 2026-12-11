@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaStudio — Цифровые продукты</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Nova<span>Studio</span></a>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button id="themeToggle" class="btn-icon" aria-label="Сменить тему">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__content">
+        <span class="badge">Веб-разработка и дизайн</span>
+        <h1>Создаём быстрые и современные цифровые продукты</h1>
+        <p>От идеи и прототипа до запуска и поддержки. Чистый код, адаптивный интерфейс и внимание к деталям.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">Смотреть проекты</a>
+          <a href="#contact" class="btn btn--outline">Обсудить задачу</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section__title">Что мы делаем</h2>
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon">🎨</div>
+            <h3>UI/UX Дизайн</h3>
+            <p>Проектируем понятные интерфейсы, которые решают задачи бизнеса и нравятся пользователям.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Frontend-разработка</h3>
+            <p>Быстрая вёрстка, плавные анимации и оптимизация производительности под любые устройства.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">🚀</div>
+            <h3>Запуск и поддержка</h3>
+            <p>Настройка хостинга, аналитики, SEO-оптимизация и дальнейшее развитие проекта.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Избранные проекты</h2>
+          <div class="filters" role="group" aria-label="Фильтр проектов">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="web">Веб-сайты</button>
+            <button class="filter-btn" data-filter="app">Приложения</button>
+          </div>
+        </div>
+        <div class="grid grid--3" id="projectsGrid">
+          <article class="project-card" data-category="web">
+            <div class="project-card__thumb thumb--1"></div>
+            <div class="project-card__body">
+              <span class="tag">Веб-сайт</span>
+              <h3>FinFlow</h3>
+              <p>Лендинг для финтех-стартапа с интерактивным калькулятором доходности.</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="app">
+            <div class="project-card__thumb thumb--2"></div>
+            <div class="project-card__body">
+              <span class="tag">Приложение</span>
+              <h3>TaskPulse</h3>
+              <p>Веб-приложение для управления задачами команды в реальном времени.</p>
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-card__thumb thumb--3"></div>
+            <div class="project-card__body">
+              <span class="tag">Веб-сайт</span>
+              <h3>EcoMarket</h3>
+              <p>Интернет-магазин органических продуктов с быстрым поиском и корзиной.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact__box">
+        <div>
+          <h2 class="section__title">Свяжитесь с нами</h2>
+          <p class="contact__desc">Оставьте заявку, и мы ответим в течение рабочего дня.</p>
+        </div>
+        <form id="contactForm" class="form">
+          <input type="text" id="name" placeholder="Ваше имя" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <textarea id="message" rows="4" placeholder="Расскажите о проекте..." required></textarea>
+          <button type="submit" class="btn btn--primary">Отправить заявку</button>
+          <p id="formStatus" class="form__status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 NovaStudio. Все права защищены.</p>
+      <a href="#">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js.js"></script>
+</body>
+</html>
